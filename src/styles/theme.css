@@ -34,8 +34,8 @@
   --color-night-2: #12243a;
 
   /* Fonts */
-  --font-display: 'Unbounded Variable', 'Unbounded', ui-sans-serif, system-ui, sans-serif;
-  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'acumin-variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'acumin-variable', ui-sans-serif, system-ui, sans-serif;
 
   /* Fluid type scale */
   --text-mega: clamp(3rem, 11vw, 10rem);
