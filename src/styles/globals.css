@@ -23,6 +23,10 @@
     text-wrap: balance;
   }
 
+  h1 {
+    @apply font-bold;
+  }
+
   p {
     text-wrap: pretty;
   }
